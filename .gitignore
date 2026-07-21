@@ -19,7 +19,7 @@ scripts/*.js
 !scripts/install-loader.js
 src
 
-www/
+
 /test-results/
 /playwright-report/
 /playwright/.cache/
